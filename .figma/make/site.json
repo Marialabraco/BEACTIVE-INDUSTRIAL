@@ -1,0 +1,11 @@
+{
+  "title": "BE ACTIVE - INDUSTRIAL",
+  "description": "An interactive map helps customers find two technical service locations, view contact and service details, and get directions with mobile-friendly controls.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

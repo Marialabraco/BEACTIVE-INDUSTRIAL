@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="14" viewBox="0 0 60 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" clip-path="url(#clip0_0_38)">
+<g id="Group" filter="url(#filter0_d_0_38)">
+<path id="Vector" d="M3.2 9H1.8C1.35817 9 1 9.35817 1 9.8V11.2C1 11.6418 1.35817 12 1.8 12H3.2C3.64183 12 4 11.6418 4 11.2V9.8C4 9.35817 3.64183 9 3.2 9Z" fill="#123B2B"/>
+<path id="Vector_2" d="M7.2 7H5.8C5.35817 7 5 7.35817 5 7.8V11.2C5 11.6418 5.35817 12 5.8 12H7.2C7.64183 12 8 11.6418 8 11.2V7.8C8 7.35817 7.64183 7 7.2 7Z" fill="#123B2B"/>
+<path id="Vector_3" d="M11.2 4H9.8C9.35817 4 9 4.35817 9 4.8V11.2C9 11.6418 9.35817 12 9.8 12H11.2C11.6418 12 12 11.6418 12 11.2V4.8C12 4.35817 11.6418 4 11.2 4Z" fill="#123B2B"/>
+<path id="Vector_4" d="M15.2 2H13.8C13.3582 2 13 2.35817 13 2.8V11.2C13 11.6418 13.3582 12 13.8 12H15.2C15.6418 12 16 11.6418 16 11.2V2.8C16 2.35817 15.6418 2 15.2 2Z" fill="#123B2B"/>
+<path id="Vector_5" d="M21 5C26 0 32 0 37 5L35 7C31 3.5 27 3.5 23 7L21 5ZM25 9C27.5 6.5 30.5 6.5 33 9L29 13L25 9Z" fill="#123B2B"/>
+<path id="Vector_6" d="M55 4H43C42.4477 4 42 4.44772 42 5V9C42 9.55228 42.4477 10 43 10H55C55.5523 10 56 9.55228 56 9V5C56 4.44772 55.5523 4 55 4Z" fill="#123B2B"/>
+<path id="Vector_7" d="M58.8 5H58.7C58.3134 5 58 5.3134 58 5.7V8.3C58 8.6866 58.3134 9 58.7 9H58.8C59.1866 9 59.5 8.6866 59.5 8.3V5.7C59.5 5.3134 59.1866 5 58.8 5Z" fill="#123B2B"/>
+</g>
+<path id="Vector_8" d="M42.4 2H55.6C56.9255 2 58 3.07452 58 4.4V9.6C58 10.9255 56.9255 12 55.6 12H42.4C41.0745 12 40 10.9255 40 9.6V4.4C40 3.07452 41.0745 2 42.4 2Z" stroke="#123B2B" stroke-opacity="0.55"/>
+</g>
+<defs>
+<filter id="filter0_d_0_38" x="-0.6" y="-0.35" width="61.7" height="14.95" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.85" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_38"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.375"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.953 0 0 0 0 0.961 0 0 0 0 0.949 0 0 0 0.92 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_38"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_38" result="shape"/>
+</filter>
+<clipPath id="clip0_0_38">
+<rect width="60" height="14" fill="white"/>
+</clipPath>
+</defs>
+</svg>
