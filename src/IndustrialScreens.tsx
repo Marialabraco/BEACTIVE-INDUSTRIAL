@@ -19,7 +19,7 @@ const images = {
 }
 
 function Asset({ file, className = '' }: { file: string; className?: string }) {
-  return <img alt="" src={`/assets/${file}.svg`} className={`block shrink-0 ${className}`} />
+  return <img alt="" src={`${import.meta.env.BASE_URL}assets/${file}.svg`} className={`block shrink-0 ${className}`} />
 }
 
 export function StatusBar() {
